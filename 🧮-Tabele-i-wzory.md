@@ -1,5 +1,3 @@
-# 🧮 Tabele i wzory
-
 ## Zwierzaki
 | Tier | Zwierzaki | Szansa: Jajko Zwykłe (250k) | Szansa: Jajko Elitarne max(5 000 000, money_snapshot_value / 4) | Podstawa CP |
 | --- | :---: | :---: | :---: | :---: |
