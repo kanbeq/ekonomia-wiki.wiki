@@ -1,6 +1,6 @@
 # 🐾 Wiki zwierzaków
 
-- [[🏠 Strona główna|Home]]
+- [[🏠 Strona główna|Zwierzaki]]
 - [[🚀 Jak zacząć|Jak-zaczac]]
 - [[🎮 Komendy|Komendy]]
 - [[🐾 Twój zwierzak|Zwierzak]]
