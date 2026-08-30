@@ -1,0 +1,1 @@
+Zacznij od zakupu jajka - komenda /kup
