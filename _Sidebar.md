@@ -17,5 +17,5 @@
 - [[Poddanie bez walki|Poddanie-bez-walki]]
 - [[Ranking|Ranking]]
 - [[Historia zwierzaka|Historia]]
-- [[Tabele i wzory|Tabele-i-wzory]]
+- [[Tabele i wzory|🧮-Tabele-i-wzory]]
 - [[FAQ|FAQ]]
