@@ -1,5 +1,3 @@
-# Zwierzaki
-
 ## Spis treści
 
 - [Jak zacząć](#jak-zacząć)
