@@ -18,6 +18,8 @@ Radar może dodatkowo pokazać do **3** graczy bez zwierzaka, jeśli mają mają
 
 Taki wpis jest oznaczany jako `surrender`. Cele te są sortowane według majątku.
 
+Więcej tutaj >> [[Poddanie bez walki|Poddanie-bez-walki]]
+
 ## Anti-farming
 
 Po ataku na konkretną osobę obowiązuje **1 godzina** blokady ponownego ataku na ten sam cel.
