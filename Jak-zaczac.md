@@ -5,7 +5,7 @@ flowchart TD
     A[#47;kup] --> B[🥚 Kup jajko]
     B --> C[🐾 Otwórz jajko i zdobądź zwierzaka]
     C --> D[#47;zwierzak]
-    D --> E[🍖 Karm (#47;kup)]
+    D --> E[🍖 Karm #40;#47;kup#41;]
     D --> F[❤️ Głaszcz]
     D --> G[🏋️ Trenuj]
     C --> H[#47;walcz]
