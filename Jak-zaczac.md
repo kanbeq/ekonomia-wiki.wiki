@@ -2,13 +2,13 @@
 
 ```mermaid
 flowchart TD
-    A[/kup] --> B[🥚 Kup jajko]
+    A[#47;kup] --> B[🥚 Kup jajko]
     B --> C[🐾 Otwórz jajko i zdobądź zwierzaka]
-    C --> D[/zwierzak]
+    C --> D[#47;zwierzak]
     D --> E[🍖 Karm]
     D --> F[❤️ Głaszcz]
     D --> G[🏋️ Trenuj]
-    C --> H[/walcz]
+    C --> H[#47;walcz]
     H --> I[🎯 Sprawdź cele]
     I --> J[⚔️ Zaatakuj]
 ```
