@@ -1,49 +1,17 @@
 # 📜 Historia zwierzaka
 
-System zapisuje ważne wydarzenia związane ze zwierzakiem.
+W `/zwierzak` możesz sprawdzić ostatnie wydarzenia związane ze swoim pupilem.
 
-## Typy wydarzeń
+Historia pokazuje m.in.:
+- ataki i obrony,
+- tarcze,
+- otwarcia jajek,
+- ucieczkę,
+- karmienie,
+- głaskanie,
+- trening,
+- poddanie przeciwnika lub własne poddanie.
 
-- 🛡️ atak zablokowany tarczą,
-- 🛡️ obrona zakończona blokadą tarczy,
-- 🎉 wygrany atak,
-- 😵 przegrany atak,
-- 🥳 wygrana obrona,
-- 😵 przegrana obrona,
-- 🥚 otwarcie jajka,
-- 💨 ucieczka zwierzaka,
-- 🍖 karmienie,
-- ❤️ głaskanie,
-- 🏋️ trening,
-- 🏳️ zwycięstwo przez poddanie przeciwnika,
-- 🏳️ poddanie się bez walki,
-- 📋 bezpośrednia zmiana wartości.
+Przy wpisach zobaczysz najważniejsze zmiany, np. monety, XP, poziom, gwiazdki lub głód.
 
-## Wartości w logach
-
-W zależności od wydarzenia log może pokazać kilka zmian w jednej linii, np.:
-
-```text
-Monety: +125 000 | XP: +15 | Lvl: +1 | Gwiazdki: +1 | Głód: -20
-```
-
-Powinny być pokazane wszystkie wartości, które faktycznie wystąpiły w danym evencie.
-
-## Jajka
-
-Dla otwarcia jajka historia może pokazać tier, wariant, monety, XP, poziom i gwiazdki.
-
-Dodatkowo wpis może opisywać relację:
-- wylosowano pierwszego zwierzaka,
-- wylosowano lepszego,
-- wylosowano takiego samego,
-- wylosowano gorszego.
-
-Oraz skutek:
-- dodano nowego zwierzaka,
-- dodano XP,
-- zastąpiono zwierzaka,
-- przyznano rekompensatę,
-- nie przyznano rekompensaty przy wymaksowanym zwierzaku.
-
-Dla `egg_type = 2` wpis może być opisany jako **„Otwarto jajko elitarne”**.
+Przy jajkach historia może dodatkowo powiedzieć, czy wylosowany zwierzak był pierwszy, lepszy, taki sam czy gorszy oraz czy został dodany, zamieniony, zamieniony na XP albo zakończył się rekompensatą.

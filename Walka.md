@@ -1,41 +1,25 @@
 # ⚔️ Walka
 
-Walki pozwalają zdobywać XP i monety kosztem ryzyka, głodu i cooldownów.
+Walki to główny sposób rywalizacji między zwierzakami.
 
-## Koszt rozpoczęcia ataku
+## Jak rozpocząć?
 
-Każdy atak kosztuje **15 punktów głodu**. Atak jest blokowany przy głodzie `<= 15`.
+Użyj `/walcz`, zobacz radar i wybierz przeciwnika.
 
-## Szansa na zwycięstwo
+## Koszt ataku
 
-```text
-P(wygranej) = AttackerCP / (AttackerCP + DefenderCP)
-```
+Każdy atak kosztuje **15 głodu**. Musisz mieć co najmniej 16 głodu.
 
-Wynik jest przeliczany na procent i porównywany z losowaniem `1–100`.
+## Jak działa szansa?
 
-Przykład dla 400 CP przeciwko 500 CP daje około 44% szansy.
+Im silniejszy jesteś względem przeciwnika, tym większa szansa na wygraną. Przy podobnej mocy walka jest zbliżona do 50/50. Kolejność na radarze nie jest przypadkowa - na samej górze listy znajduje się zwierzak, z którym masz największe szanse
 
-## Przebieg
+## Wygrana
 
-```mermaid
-flowchart TD
-    A[⚔️ Atak] --> B{Wszystkie blokady spełnione?}
-    B -- Nie --> X[⚠️ Warning]
-    B -- Tak --> C[-15 głodu atakującego]
-    C --> D{Obrońca ma tarczę?}
-    D -- Tak --> E[🛡️ Atak zablokowany]
-    D -- Nie --> F[🎲 Losowanie wyniku]
-    F --> G{Wygrana?}
-    G -- Tak --> H[+10–20 XP i monety]
-    G -- Nie --> I[-10–15 XP]
-    I --> J[Obrońca +5–15 XP]
-```
+Po wygranej możesz dostać **10–20 XP** oraz monety, które są zabierane przeciwnikowi. Pokonany gracz dostaje ochronę w postaci tarcz.
 
-## Po przegranej
+## Przegrana
 
-Atakujący ma **1 godzinę cooldownu** przed kolejną walką.
+Po przegranej tracisz **10–15 XP**, a obrońca dostaje **5–15 XP**. Dodatkowo przez **1 godzinę** nie możesz rozpocząć kolejnej walki.
 
-## Głód obrońcy
-
-Obrońca nie traci głodu za sam fakt bycia zaatakowanym.
+Tego samego przeciwnika nie można atakować częściej niż raz na godzinę.

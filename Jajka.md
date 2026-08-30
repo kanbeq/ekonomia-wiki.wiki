@@ -1,10 +1,10 @@
 # 🥚 Jajka
 
-Jajka służą do zdobywania nowych zwierzaków albo rozwijania już posiadanych.
+Jajka pozwalają zdobyć pierwszego zwierzaka, ulepszyć obecnego albo dostać dodatkowe XP.
 
 ## Zwykłe jajko
 
-Standardowa cena: **250 000 monet**.
+Cena: **250 000 monet**.
 
 | Tier | Szansa |
 |---|---:|
@@ -15,44 +15,21 @@ Standardowa cena: **250 000 monet**.
 
 ## Elitarne jajko
 
-Standardowa cena:
-
-```text
-max(5 000 000, money_snapshot_value / 4)
-```
+Kosztuje co najmniej **5 000 000 monet**, a jego cena może być wyższa zależnie od Twojego majątku.
 
 | Tier | Szansa |
 |---|---:|
-| Tier 1 | 0% |
 | Tier 2 | 50% |
 | Tier 3 | 35% |
 | Tier 4 | 15% |
 
-## Co dzieje się po losowaniu?
+Elitarne jajko nie może dać Tieru 1.
 
-```mermaid
-flowchart TD
-    A[🥚 Otwarcie jajka] --> B[Losowanie tieru]
-    B --> C[Losowanie wariantu]
-    C --> D{Masz aktywnego zwierzaka?}
-    D -- Nie --> E[🐾 Nowy zwierzak]
-    D -- Tak --> F{Wylosowany tier > obecny?}
-    F -- Tak --> G[🔄 Zastąpienie zwierzaka]
-    F -- Nie --> H{Zwierzak wymaksowany?}
-    H -- Nie --> I{Ten sam tier?}
-    I -- Tak --> J[+15 XP]
-    I -- Nie --> K[+5 XP]
-    H -- Tak --> L{Zwykłe, płatne jajko?}
-    L -- Tak --> M[💰 Rekompensata 101% ceny]
-    L -- Nie --> N[Brak rekompensaty]
-```
+## Co stanie się po losowaniu?
 
-## Ważne zasady
+- Nie masz zwierzaka → dostajesz wylosowanego.
+- Trafisz wyższy tier → nowy zwierzak zastępuje obecnego.
+- Trafisz ten sam tier → **+15 XP**.
+- Trafisz niższy tier → **+5 XP**.
 
-- Ten sam tier daje **+15 XP**.
-- Niższy tier daje **+5 XP**.
-- Wyższy tier zastępuje obecny tier i wariant oraz przywraca głód do 100.
-- Płatne zwykłe jajko przy wymaksowanym zwierzaku może dać **101% ceny** rekompensaty.
-- Elitarne jajko nie daje tej rekompensaty.
-- Darmowe jajko również nie daje rekompensaty.
-- Cena może być niestandardowa, w tym `0` dla kodu promocyjnego.
+Przy wymaksowanym zwierzaku płatne zwykłe jajko może dać rekompensatę. Elitarne i darmowe jajka jej nie dają.

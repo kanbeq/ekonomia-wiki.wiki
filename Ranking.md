@@ -1,11 +1,12 @@
-# 🏆 Ranking zwierzaków
+# 🏆 Ranking
 
-Ranking zwierzaków jest sortowany kolejno według:
+Ranking pokazuje najlepiej rozwinięte zwierzaki.
 
-1. **Prestiżu**
-2. **Tieru**
-3. **Gwiazdek**
-4. **Poziomu**
-5. **XP**
+Przy ustalaniu kolejności liczy się przede wszystkim:
+1. prestiż,
+2. tier,
+3. gwiazdki,
+4. poziom,
+5. XP.
 
-Ranking nie jest więc bezpośrednio sortowany po CP, chociaż używa podobnych statystyk.
+Ranking obejmuje aktywne zwierzaki.

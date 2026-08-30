@@ -1,32 +1,14 @@
 # 🏋️ Trening
 
-Trening pozwala wymienić monety i część głodu na XP.
+Trening to pewny sposób na zdobywanie XP.
 
-## Domyślne parametry
-
-| Parametr | Wartość |
+| Co? | Wartość |
 |---|---:|
 | Koszt | 100 000 monet |
-| XP | +25 |
+| Nagroda | +25 XP |
 | Głód | -20 |
-| Cooldown | 12 godzin |
+| Przerwa | 12 godzin |
 
-## Warunki treningu
+Trening zostanie zablokowany, jeśli nie masz zwierzaka, masz za mało głodu, trwa przerwa po poprzednim treningu, nie masz monet albo zwierzak jest już wymaksowany.
 
-Trening nie powiedzie się, jeśli:
-- nie masz aktywnego zwierzaka,
-- zwierzak ma za mało głodu,
-- trwa cooldown,
-- zwierzak ma już maksymalny poziom i gwiazdki,
-- nie masz wymaganej liczby monet.
-
-## Ochrona przed utratą peta
-
-Jeśli trening kosztuje 20 głodu, zwierzak musi mieć **więcej niż 20**.
-
-```text
-20 głodu → trening zablokowany
-21 głodu → trening możliwy → zostaje 1
-```
-
-Po treningu system sam przelicza XP, poziom i gwiazdki. Bot nie powinien wykonywać tej samej logiki drugi raz.
+Jeśli trening kosztuje 20 głodu, potrzebujesz co najmniej 21 — system nie pozwoli zejść treningiem do zera.

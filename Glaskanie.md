@@ -1,17 +1,7 @@
 # ❤️ Głaskanie
 
-Głaskanie to bezpieczna aktywność dająca monety.
+Głaskanie zwierzaka daje monety i możesz robić to raz na **6 godzin**.
 
-## Cooldown
+Nagroda rośnie wraz z siłą Twojego zwierzaka. Im mocniejszy pupil, tym więcej monet dostaniesz.
 
-Domyślnie **6 godzin**.
-
-## Nagroda
-
-```text
-Nagroda = round(8990 + BP / 10)
-```
-
-Dla `BP = 32 745` daje to około `12 265` monet.
-
-Im silniejszy zwierzak, tym większa nagroda za głaskanie.
+Komenda pokaże Ci zdobywaną nagrodę oraz czas następnego możliwego głaskania.

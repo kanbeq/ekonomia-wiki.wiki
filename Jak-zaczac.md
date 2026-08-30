@@ -1,34 +1,21 @@
 # 🚀 Jak zacząć
 
-```mermaid
-flowchart TD
-    A[#47;kup] --> B[🥚 Kup jajko]
-    B --> C[🐾 Otwórz jajko i zdobądź zwierzaka]
-    C --> D[#47;zwierzak]
-    D --> E[🍖 Karm #40;#47;kup#41;]
-    D --> F[❤️ Głaszcz]
-    D --> G[🏋️ Trenuj]
-    C --> H[#47;walcz]
-    H --> I[🎯 Sprawdź cele]
-    I --> J[⚔️ Zaatakuj]
-```
+## 1. Kup jajko
 
-## 1. Zdobądź zwierzaka
+Użyj `/kup` i wybierz jajko. Po otwarciu pierwszego jajka dostaniesz swojego pierwszego zwierzaka.
 
-Skorzystaj ze sklepu przez `/kup` i wybierz jajko. Zwykłe jajko jest tańsze, elitarne ma lepsze szanse na wysoki tier.
+## 2. Sprawdź zwierzaka
 
-## 2. Sprawdzaj stan pupila
+Użyj `/zwierzak`. Zobaczysz jego najważniejsze statystyki oraz dostępne akcje.
 
-Menu `/zwierzak` służy do zarządzania zwierzakiem. Najważniejsze są: głód, trening, głaskanie i historia wydarzeń.
+## 3. Pilnuj głodu
 
-## 3. Dbaj o głód
+Głód zwierzaka spada z czasem. Jeśli pozwolisz mu spaść do zera, zwierzak ucieknie.
 
-Głód spada z czasem. Nie odkładaj karmienia do ostatniej chwili, ponieważ przy 0 zwierzak ucieknie.
+## 4. Zdobywaj XP
 
-## 4. Rozwijaj zwierzaka
-
-Trening i walki dają XP. Po uzbieraniu 100 XP zwierzak awansuje.
+XP możesz zdobywać przez trening, walki, wyniki z jajek oraz wybrane nagrody i promocje.
 
 ## 5. Walcz
 
-`/walcz` bez wskazanego celu pokazuje radar przeciwników. Zwykli przeciwnicy są dobierani według CP. Na radarze mogą też pojawić się gracze bez zwierzaka, oznaczeni jako cele do poddania bez walki.
+Użyj `/walcz`, aby zobaczyć radar przeciwników. System pokaże graczy, z którymi możesz się zmierzyć, a czasem również graczy bez zwierzaka, którzy mogą poddać się bez walki.

@@ -1,28 +1,32 @@
-# ✨ XP, poziomy i gwiazdki
+# ✨ Rozwój zwierzaka
 
-## 100 XP = awans
+Zwierzak rozwija się dzięki XP.
+
+## Poziomy
+
+Po zdobyciu 100 XP zwierzak awansuje o poziom. Nadwyżka XP nie przepada.
+
+Przykład:
+
+```text
+Poziom 4, 85 XP
++25 XP
+= Poziom 5, 10 XP
+```
+
+## Gwiazdki
+
+Gdy zwierzak jest na poziomie 10, kolejne 100 XP daje gwiazdkę, a poziom wraca do 1.
 
 ```mermaid
 flowchart TD
-    A[Zdobycie XP] --> B{XP >= 100?}
-    B -- Nie --> Z[Koniec]
-    B -- Tak --> C{Poziom < 10?}
-    C -- Tak --> D[+1 poziom i -100 XP]
-    D --> B
-    C -- Nie --> E{Gwiazdki < 5?}
-    E -- Tak --> F[+1 gwiazdka, poziom = 1, -100 XP]
-    F --> B
-    E -- Nie --> G[Zwierzak wymaksowany]
+    A[Zdobywasz XP] --> B{Masz 100 XP?}
+    B -- Nie --> Z[Grasz dalej]
+    B -- Tak --> C{Poziom poniżej 10?}
+    C -- Tak --> D[⬆️ +1 poziom]
+    C -- Nie --> E[⭐ +1 gwiazdka<br/>Poziom wraca do 1]
 ```
 
-## Awans poziomu
+## Maksimum
 
-Jeśli poziom jest mniejszy niż 10, każde pełne 100 XP daje +1 poziom. Nadwyżka XP nie przepada.
-
-## Zdobywanie gwiazdki
-
-Na poziomie 10 przekroczenie kolejnego progu 100 XP daje +1 gwiazdkę, a poziom wraca do 1.
-
-## Maksymalny rozwój
-
-Obecna granica to poziom 10 i 5 gwiazdek. Po osiągnięciu maksimum dalszy rozwój XP jest ograniczony.
+Zwierzak może osiągnąć poziom 10 i 5 gwiazdek.
