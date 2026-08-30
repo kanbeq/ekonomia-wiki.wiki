@@ -2,6 +2,6 @@
 > Tutaj znajdziesz wszystkie niezbędne informacje na temat funkcjonowania serwerowej ekonomii
 ***
 ## Szybkie linki
-[[Lotto|Lotto]]
-[[Gry w ekonomii|Gry-w-ekonomii]]
-[[Zwierzaki|Zwierzaki]]
+- [[Lotto|Lotto]]
+- [[Gry w ekonomii|Gry-w-ekonomii]]
+- [[Zwierzaki|Zwierzaki]]
